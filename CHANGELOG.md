@@ -10,7 +10,7 @@
 
 ### Documentation
 
-## [v0.1.0] - (DD/MM/YYYY)
+## [v0.1.0] - (20/12/2026)
 
 ### Added
 
