@@ -5,17 +5,17 @@
 # -----===== LXC OUTPUTS =====----- #
 output "lxc_id" {
   description = "LXC container ID"
-  value       = proxmox_virtual_environment_container.lxc[*].lxc_id
+  value       = proxmox_virtual_environment_container.lxc[*].vm_id
 }
 
 output "lxc_name" {
   description = "LXC hostname"
-  value       = proxmox_virtual_environment_container.lxc[*].lxc_name
+  value       = proxmox_virtual_environment_container.lxc[*].initialization[*].hostname
 }
 
 output "lxc_ip_address" {
   description = "LXC IP address"
-  value       = proxmox_virtual_environment_container.lxc[*].lxc_ip_address
+  value       = proxmox_virtual_environment_container.lxc.initialization[*].ip_config[*].ipv4[*].address
 }
 
 # -----===== FIREWALLS =====----- #

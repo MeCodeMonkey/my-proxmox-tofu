@@ -8,7 +8,7 @@ resource "proxmox_backup_job" "daily" {
   schedule = var.backup_schedule
   storage  = "BACKUP_STORAGE_NAME_GOES_HERE"
 
-  vmid = [tostring(proxmox_virtual_environment_container.lxc.lxc_id)]
+  vmid = [tostring(proxmox_virtual_environment_container.lxc.vm_id)]
 
   mode     = "snapshot"
   compress = "zstd"
