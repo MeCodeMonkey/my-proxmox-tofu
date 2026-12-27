@@ -3,7 +3,7 @@
 # ======================================= #
 
 # -----===== VM CONFIGURATION =====----- #
-vm_id          = 300
+vm_id          = 3000
 vm_name        = "vm3"
 vm_tags        = ["tag1", "tag2", "tag3"]
 vm_description = "Proxmox VM - VM3"
