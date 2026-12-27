@@ -74,12 +74,6 @@ variable "lxc_protection" {
   default     = false
 }
 
-variable "lxc_start_on_boot" {
-  description = "Start container when host boots"
-  type        = bool
-  default     = true
-}
-
 variable "lxc_started" {
   description = "Whether the container should be started"
   type        = bool
@@ -88,12 +82,6 @@ variable "lxc_started" {
 
 variable "lxc_start_on_boot" {
   description = "Start container when host boots"
-  type        = bool
-  default     = true
-}
-
-variable "lxc_started" {
-  description = "Whether the container should be started"
   type        = bool
   default     = true
 }
