@@ -1,0 +1,9 @@
+---
+# ============================================================= #
+#      CONTAINERS OPENTOFU - SOPS ENCRYPTION CONFIGURATION      #
+# ============================================================= #
+
+creation_rules:
+  - path_regex: linux-containers\.sops\.(yml|yaml)$
+    age: >-
+      YOUR_AGE_KEYS_GO_HERE

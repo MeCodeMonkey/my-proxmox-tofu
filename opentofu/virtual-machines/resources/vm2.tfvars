@@ -3,7 +3,7 @@
 # ======================================= #
 
 # -----===== VM CONFIGURATION =====----- #
-vm_id          = 200
+vm_id          = 2000
 vm_name        = "vm2"
 vm_tags        = ["tag1", "tag2", "tag3"]
 vm_description = "Proxmox VM - VM2"

@@ -20,12 +20,6 @@ variable "bridge" {
   default     = "NETWORK_BRIDGE_GOES_HERE"
 }
 
-variable "dns_servers" {
-  description = "DNS servers"
-  type        = list(string)
-  default     = ["1.1.1.1"]
-}
-
 variable "domain_name" {
   description = "Domain name for resources"
   type        = string
@@ -49,6 +43,12 @@ variable "vm_description" {
   description = "Description for the instance"
   type        = string
   default     = ""
+}
+
+variable "vm_tags" {
+  description = "VM tags"
+  type        = list(string)
+  default     = []
 }
 
 variable "vm_ip_address" {
@@ -102,13 +102,7 @@ variable "vm_disk_size" {
 variable "vm_template_id" {
   description = "Template ID to clone from"
   type        = number
-  default     = 9999 #TEMPLATE_ID_GOES_HERE
-}
-
-variable "vm_tags" {
-  description = "VM tags"
-  type        = list(string)
-  default     = []
+  default     = 9999 # TEMPLATE_ID_GOES_HERE
 }
 
 variable "vm_pool_id" {

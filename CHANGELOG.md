@@ -10,6 +10,40 @@
 
 ### Documentation
 
+## [v0.2.0] - (27/12/2026)
+
+### Added
+
+- `linux-containers/` directory under opentofu, storing all of the files for deploying linux containers.
+- `config/` as an empty directory for storing files used in linux container deployments.
+- `resources` directory for storing the configuration of the environments / resources being deployed.
+- `lxc1.tfvars` file containing the configuration for lxc1.
+- `lxc2.tfvars` file containing the configuration for lxc2.
+- `lxc3.tfvars` file containing the configuration for lxc3.
+- `terraform/` directory for storing all of the necessary opentofu files for linux container deployments.
+- `backend.tf` file, specifying the backend for OpenTofu states, intentionally left blank to be supplied by the `tofu.sh` shell script.
+- `backups.tf` file, defining the backup jobs for each linux container.
+- `firewall.tf` file, defining the firewall configurations for each linux container deployed.
+- `lxc.tf` file for specifically deploying the linux containers defined in the .tfvars configuration files.
+- `main.tf` file, containing locals and data blocks for pulling in secrets.
+- `outputs.tf` file, defining the project outputs and the information pull from each file.
+- `providers.tf` file, specifying the provider configuration used by OpenTofu.
+- `variables.tf` file, defining the variables used in this project.
+- `.sops.yaml` configuration file for encrypted sops files, using age keys.
+- `linux-containers.sops.yaml` **unencrypted** secrets file for deployments.
+- `tofu.sh` shell script file for deployment support.
+
+### Changed
+
+- `virtual-machines/variables.tf` file by adding a new vm_tags variable for virtual machine deployments
+- `virtual-machines/resources/vm1.tfvars` file by changing the vm_id variable to the 1000-9999 range
+- `virtual-machines/resources/vm2.tfvars` file by changing the vm_id variable to the 1000-9999 range
+- `virtual-machines/resources/vm3.tfvars` file by changing the vm_id variable to the 1000-9999 range
+
+### Documentation
+
+- `CHANGELOG.md` with changes for v0.2.0 release of the project.
+
 ## [v0.1.0] - (20/12/2026)
 
 ### Added
